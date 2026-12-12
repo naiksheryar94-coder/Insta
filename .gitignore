@@ -1,7 +1,0 @@
-node_modules/
-dist/
-android/
-.env
-*.jks
-*.keystore
-.DS_Store
