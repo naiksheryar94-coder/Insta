@@ -1,0 +1,14 @@
+{
+  "name": "postpeer-instagram-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@postpeer/node": "0.8.5",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
